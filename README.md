@@ -155,7 +155,6 @@ Use the download button on this page — it opens the ACE-Step 1.5 offline insta
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -163,8 +162,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-*Search tags: ace step 2026 · ace step 2026 free download · ace step 2026 full version · ace step 2026 offline installer · ace step 2026 windows 11 · ace step 2026 windows 10 · ace step 2026 setup · ace step 2026 x64*
 
 ## Credits
 
