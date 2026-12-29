@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="ACE-Step 1.5 logo" width="96"></p>
 <h1 align="center">ACE-Step 1.5</h1>
 <p align="center">Open-source music generation on your own GPU: type a caption and lyrics, get a finished song in seconds, then cover, repaint or remix it</p>
+<p align="center"><b>ACE-Step 1.5 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -146,6 +147,14 @@ The MIT license covers the software and the model card says the model is built t
 Both are from docs/pics in the ACE-Step 1.5 repository. The first shows the Settings tab with the model selector, GPU and VRAM line (an RTX 6000 Ada with 47.4 GB) and the backend and offload checkboxes. The second shows the Dataset Builder with 13 audio files, durations, BPM, key, caption field and the Transcribe Lyrics (LM) button.
 
 </details>
+
+<details>
+<summary>Where can I download ACE-Step 1.5 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the ACE-Step 1.5 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: ace step 2026 free download, ace step 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
