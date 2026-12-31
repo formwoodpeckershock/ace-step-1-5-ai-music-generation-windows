@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ACE-Step 1.5 is an open-source music generation model from ACE-Music, co-led by ACE Studio and StepFun. Give it a caption, and optionally lyrics, and it returns a finished track. The project's own figures put a full song under 2 seconds on an A100 and under 10 seconds on an RTX 3090, with the 2B DiT fitting in under 4 GB of VRAM. The repository github.com/ACE-Music/ACE-Step-1.5 had 16,878 stars and 2,256 forks on 29 December 2026, its last push was 14 December 2026, and the code is MIT licensed. The 1.5 weights live on Hugging Face as ACE-Music/Ace-Step1.5, created on 23 January 2026 with 1,039 likes; the XL 4B DiT variants followed on 2 April 2026.
@@ -27,7 +27,7 @@ Everything runs on your own machine: Windows, Linux and macOS, on CUDA, AMD ROCm
 ![ACE-Step 1.5 Dataset Builder tab: 13 audio files found in datasets/2.2, table of filename, duration, lyrics status, BPM and key rows, dataset name my_lora_dataset, and the Transcribe Lyrics (LM) button plus trigger tag field](screenshots/ace-step-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -160,7 +160,7 @@ Use the download button on this page — it opens the ACE-Step 1.5 offline insta
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ace-step-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
